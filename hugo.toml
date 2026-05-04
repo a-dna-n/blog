@@ -1,3 +1,18 @@
-baseURL = 'https://example.org/'
+baseURL =  'https://a-dna-n.github.io/blog'
 locale = 'en-us'
-title = 'My New Hugo Project'
+title = 'aDNAn Derti GitHub blog'
+theme = 'beautiful'
+
+[params]
+    author = "Adnan Derti, frequently aDNAn"         
+    description = "Mutation central."
+    homepage = "https://a-dna-n.github.halogenica.net"
+
+   showPageDates = true
+
+[[params.social]]
+  icon = "github"
+  name = "GitHub"
+  url = "https://github.com/a-dna-n"
+
+
